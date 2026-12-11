@@ -1,0 +1,37 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+#t-index{
+    size: 40;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+.cabecario{
+    display: flex;
+    justify-content: center;
+    background-color: black;
+}
+
+.menulinks{
+    width: 100%;
+}
+
+#menunavegacao{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#menunavegacao > a{
+    color: blueviolet;
+    text-decoration: none;
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#menunavegacao > a :hover{
+    color: black;
+}
