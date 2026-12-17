@@ -5,6 +5,7 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    background-image: url('https://img.magnific.com/vetores-premium/star-sky-fundo-de-estrelas-do-espaco-particulas-de-brilho_160081-198.jpg?semt=ais_hybrid&w=740&q=80')
 }
 
 #t-index{
@@ -29,14 +30,17 @@ body {
 }
 
 #menunavegacao > a{
-    color: blueviolet;
+    color: white;
     text-decoration: none;
     font-size: 23px;
     font-family: 'Courier New', Courier, monospace;
+    background-color: blueviolet;
+    padding: 10px;
+    border-radius: 8px;
 }
 
 #menunavegacao > a:hover{
-    color: black;
+    color: rgb(0, 0, 0);
 }
 
 .rodap {
@@ -110,4 +114,17 @@ h2 {
     max-width: 45%;
     height: auto;
     border-radius: 12px;
+}
+
+.cartao2 ul {
+    font-size: 20px;
+    text-align: left;
+}
+
+.cartao2 li {
+    margin-bottom: 12px;
+}
+
+.cartao2 a {
+    color: white;
 }
