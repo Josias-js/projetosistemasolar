@@ -27,3 +27,17 @@ Interação que consigo explicar: O :hover, que faz os botões mudarem de cor qu
 Teste ou problema investigado: Testei a imagem de fundo e as mudanças que fiz nos botões do menu.
 
 O que foi observado e o que foi corrigido: A imagem de fundo não aparecia porque eu tinha esquecido de colocar url() no endereço. Depois que corrigi, funcionou normalmente. Também testei as cores dos botões e o efeito de passar o mouse por cima.
+
+# Integrante: Matheus
+
+Minha contribuição: Desenvolvimento da página "planetas.html" com os cartões do Sol e dos oito planetas usando Flexbox para organizar o layout, além dos ajustes visuais nos cartões, nas imagens e no fundo do CSS para deixar a página funcional e com visual temático.
+
+Arquivo e trecho/seletor: 'planetas.html' (header, nav, main, section class='cartao', footer class='rodap') e 'style.css' (body, .cabecario, #menunavegacao, .cartao, .rodap).
+
+Decisão de HTML ou CSS e seu efeito: Estruturei a página com header, nav, main e footer para manter o mesmo padrão do site, e organizei os cartões do Sol e dos planetas dentro de uma section com '.planetas' e '.card' usando 'display: flex', 'flex-wrap: wrap' e 'gap' para os cartões se alinharem e quebrarem linha automaticamente conforme a largura da tela. Também apliquei 'transform: translateY(-8px)' no ':hover' do '.card' para dar destaque ao passar o mouse e ajustei o fundo do 'body' para escuro com degradê e texto claro para melhorar o contraste.
+
+Interação que consigo explicar:
+
+Teste ou problema investigado: Testei a exibição das imagens dos astros dentro dos cartões, especialmente a da Terra e a inclusão do Sol, além do contraste do fundo da página com os cartões e links do menu.
+
+O que foi observado e o que foi corrigido: Ao testar a imagem da Terra no cartão escuro, faltava a classe correspondente no HTML e aparecia borda/fundo indesejado, além de o Sol ainda não estar nos cartões e o ':hover' escuro ficar difícil de ver sobre o fundo do 'body'. Apliquei os ajustes de enquadramento e recorte nas imagens no CSS, adicionei o cartão do Sol no HTML e refinei o degradê do 'body' e a cor do ':hover' no menu para manter boa leitura.

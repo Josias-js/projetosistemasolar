@@ -5,42 +5,40 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    background-image: url('https://img.magnific.com/vetores-premium/star-sky-fundo-de-estrelas-do-espaco-particulas-de-brilho_160081-198.jpg?semt=ais_hybrid&w=740&q=80')
+    background: linear-gradient(180deg, #070b14 0%, #111827 100%);
+    color: white;
 }
 
-#t-index{
+#t-index {
     font-size: 40px;
     font-family: 'Courier New', Courier, monospace;
     color: white;
 }
 
-.cabecario{
+.cabecario {
     display: flex;
     justify-content: center;
     background-color: black;
 }
 
-.menulinks{
+.menulinks {
     width: 100%;
 }
 
-#menunavegacao{
+#menunavegacao {
     display: flex;
     justify-content: space-evenly;
 }
 
-#menunavegacao > a{
-    color: white;
+#menunavegacao > a {
+    color: blueviolet;
     text-decoration: none;
     font-size: 23px;
     font-family: 'Courier New', Courier, monospace;
-    background-color: blueviolet;
-    padding: 10px;
-    border-radius: 8px;
 }
 
-#menunavegacao > a:hover{
-    color: rgb(0, 0, 0);
+#menunavegacao > a:hover {
+    color: white;
 }
 
 .rodap {
@@ -92,7 +90,8 @@ h2 {
 .cartao2 > p {
     font-size: 20px;
     margin: 4px 0;
-}    
+}
+
 .cartao2 > h2 {
     font-size: 30px;
 }
@@ -116,15 +115,97 @@ h2 {
     border-radius: 12px;
 }
 
-.cartao2 ul {
-    font-size: 20px;
+/* CONTAINER DOS PLANETAS */
+.planetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* CARD GERAL */
+.card {
+    box-sizing: border-box;
+    flex: 1 1 280px;
+    max-width: 320px;
+    background-color: #172033;
+    color: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    transition: transform 0.3s ease;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* IMAGEM DO PLANETA */
+.card img {
+    width: 160px;
+    max-width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+/* AJUSTE DA TERRA */
+.card img.terra {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
+
+/* AJUSTE DO SOL PARA FICAR REDONDO SEM FUNDO PRETO QUADRADO */
+.card img.sol {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* NOME DO PLANETA */
+.card h2 {
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+/* DESCRIÇÃO */
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+/* INFORMAÇÕES DO PLANETA */
+.card .info {
+    width: 100%;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #334155;
     text-align: left;
 }
 
-.cartao2 li {
-    margin-bottom: 12px;
+.card .info p {
+    margin: 8px 0;
+    font-size: 13px;
 }
 
-.cartao2 a {
-    color: white;
+/* CURIOSIDADE */
+.card .curiosidade {
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    background-color: #243149;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: left;
 }
