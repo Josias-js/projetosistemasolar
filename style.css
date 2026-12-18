@@ -9,7 +9,7 @@ body {
     color: white;
 }
 
-#t-index {
+.t-titulo {
     font-size: 40px;
     font-family: 'Courier New', Courier, monospace;
     color: white;
@@ -56,13 +56,13 @@ body {
     align-items: center;
     justify-content: space-between;
     gap: 16px;
-    background-color: rgb(76, 25, 125);
+    background-color: #172033;
     color: #ffffff;
     width: 720px;
     min-height: 300px;
     max-width: 100%;
     padding: 20px;
-    border: solid black 5px;
+    border: solid rgb(76, 25, 125) 3px;
     border-radius: 25px;
     margin: 0 auto 30px auto;
 }
@@ -72,13 +72,13 @@ body {
     flex-direction: column;
     align-items: center;
     gap: 16px;
-    background-color: rgb(76, 25, 125);
+    background-color: #172033;
     color: #ffffff;
     width: 720px;
     min-height: 300px;
     max-width: 100%;
     padding: 20px;
-    border: solid black 5px;
+    border: solid rgb(76, 25, 125) 3px;
     border-radius: 25px;
     margin: 0 auto 30px auto;
 }
@@ -87,14 +87,32 @@ h2 {
     font-family: 'Courier New', Courier, monospace;
 }
 
-.cartao2 > p {
-    font-size: 20px;
-    margin: 4px 0;
+.cartao2 > a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 23px;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 .cartao2 > h2 {
     font-size: 30px;
 }
+
+.cartao2 > p {
+    font-size: 17px;
+    padding: 0px;
+    margin: 0;
+    margin-top: 10px;
+}
+
+.cartao2 > ul {
+    font-size: 22px;
+}
+
+.cartao2 > a:hover {
+    color: rgb(0, 0, 0);
+}
+
 
 #cartao-texto {
     flex: 1;
@@ -115,7 +133,6 @@ h2 {
     border-radius: 12px;
 }
 
-/* CONTAINER DOS PLANETAS */
 .planetas {
     display: flex;
     flex-wrap: wrap;
@@ -126,7 +143,6 @@ h2 {
     box-sizing: border-box;
 }
 
-/* CARD GERAL */
 .card {
     box-sizing: border-box;
     flex: 1 1 280px;
@@ -136,20 +152,17 @@ h2 {
     border-radius: 15px;
     padding: 20px;
     text-align: center;
-
+    border: solid rgb(76, 25, 125) 3px;
     display: flex;
     flex-direction: column;
     align-items: center;
-
     transition: transform 0.3s ease;
 }
 
-/* EFEITO AO PASSAR O MOUSE */
 .card:hover {
     transform: translateY(-8px);
 }
 
-/* IMAGEM DO PLANETA */
 .card img {
     width: 160px;
     max-width: 100%;
@@ -157,14 +170,12 @@ h2 {
     object-fit: contain;
 }
 
-/* AJUSTE DA TERRA */
 .card img.terra {
     width: 160px;
     height: 160px;
     object-fit: contain;
 }
 
-/* AJUSTE DO SOL PARA FICAR REDONDO SEM FUNDO PRETO QUADRADO */
 .card img.sol {
     width: 160px;
     height: 160px;
@@ -172,20 +183,17 @@ h2 {
     object-fit: cover;
 }
 
-/* NOME DO PLANETA */
 .card h2 {
     font-size: 24px;
     margin: 15px 0;
 }
 
-/* DESCRIÇÃO */
 .card p {
     font-size: 14px;
     line-height: 1.6;
     color: #cbd5e1;
 }
 
-/* INFORMAÇÕES DO PLANETA */
 .card .info {
     width: 100%;
     margin-top: 10px;
@@ -199,7 +207,6 @@ h2 {
     font-size: 13px;
 }
 
-/* CURIOSIDADE */
 .card .curiosidade {
     width: 100%;
     margin-top: 12px;
@@ -208,4 +215,75 @@ h2 {
     border-radius: 8px;
     font-size: 13px;
     text-align: left;
+}
+
+.galeria-container {
+    width: 820px;
+    max-width: 100%;
+    margin: 20px auto 30px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.item-galeria {
+    background-color: #172033;
+    color: white;
+    border: 2px solid blueviolet;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 24px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.item-galeria h2 {
+    margin-top: 0;
+    font-size: 24px;
+    color: white;
+}
+
+.item-galeria p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.img-esq {
+    float: left;
+    width: 240px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 20px 10px 0;
+    border-radius: 12px;
+    border: 2px solid #334155;
+}
+
+.img-dir {
+    float: right;
+    width: 240px;
+    max-width: 45%;
+    height: auto;
+    margin: 0 0 10px 20px;
+    border-radius: 12px;
+    border: 2px solid #334155;
+}
+
+.limpa-float {
+    clear: both;
+}
+
+.cartao-destaque {
+    position: relative;
+}
+
+.etiqueta-abs {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background-color: blueviolet;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 13px;
+    padding: 4px 10px;
+    border: 2px solid black;
+    border-radius: 10px;
 }

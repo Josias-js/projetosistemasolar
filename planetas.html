@@ -5,18 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Planetas</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
         <div class="cabecario">
-            <h1 id="t-index">Planetas</h1>
+            <h1 class="t-titulo">Planetas - Sistema Solar</h1>
         </div>
 
         <nav class="menulinks">
             <menu id="menunavegacao">
                 <a href="curiosidades.html">Curiosidades</a>
                 <a href="galeria.html">Galeria</a>
-                <a href="planetas.html">Planetas</a>
+                <a href="index.html">Início</a>
             </menu>
         </nav>
     </header>
@@ -24,7 +25,7 @@
     <section class="planetas">
         <!-- CARTÃO DO SOL -->
         <div class="card">
-            <img class="sol" src="https://upload.wikimedia.org/wikipedia/commons/b/b4/The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg" alt="Sol">
+            <img class="sol" src="fotos/sol.jpg" alt="Sol">
             <h2>Sol</h2>
            
             <div class="info">
@@ -40,7 +41,7 @@
 
         <!-- CARTÃO DE MERCÚRIO -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Transparent_Mercury.png" alt="Planeta Mercúrio">
+            <img src="fotos/mercurio.png" alt="Planeta Mercúrio">
             <h2>Mercúrio</h2>
            
             <div class="info">
@@ -56,7 +57,7 @@
 
         <!-- CARTÃO DE VÊNUS -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Venus_globe_-_transparent_background.png" alt="Planeta Vênus">
+            <img src="fotos/venus.png" alt="Planeta Vênus">
             <h2>Vênus</h2>
             
             <div class="info">
@@ -72,7 +73,7 @@
 
         <!-- CARTÃO DA TERRA -->
         <div class="card">
-            <img class="terra" src="https://upload.wikimedia.org/wikipedia/commons/2/22/Earth_Western_Hemisphere_transparent_background.png" alt="Planeta Terra">
+            <img class="terra" src="fotos/terra.png" alt="Planeta Terra">
             <h2>Terra</h2>
            
             <div class="info">
@@ -88,7 +89,7 @@
 
         <!-- CARTÃO DE MARTE -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Mars_transparent.png" alt="Planeta Marte">
+            <img src="fotos/marte.png" alt="Planeta Marte">
             <h2>Marte</h2>
            
             <div class="info">
@@ -104,7 +105,7 @@
 
         <!-- CARTÃO DE JÚPITER -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/Jupiter_%28transparent%29.png" alt="Planeta Júpiter">
+            <img src="fotos/Jupiter.png" alt="Planeta Júpiter">
             <h2>Júpiter</h2>
 
             <div class="info">
@@ -120,7 +121,7 @@
 
         <!-- CARTÃO DE SATURNO -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Saturn_Rings.png" alt="Planeta Saturno">
+            <img src="fotos/saturno.png" alt="Planeta Saturno">
             <h2>Saturno</h2>
          
             <div class="info">
@@ -136,7 +137,7 @@
 
         <!-- CARTÃO DE URANO -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/3/34/Transparent_Uranus.png" alt="Planeta Urano">
+            <img src="fotos/urano.png" alt="Planeta Urano">
             <h2>Urano</h2>
         
             <div class="info">
@@ -152,7 +153,7 @@
 
         <!-- CARTÃO DE NETUNO -->
         <div class="card">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Transparent_Neptune.png" alt="Planeta Netuno">
+            <img src="fotos/netuno.png" alt="Planeta Netuno">
             <h2>Netuno</h2>
           
             <div class="info">
@@ -164,6 +165,22 @@
                 <strong>Curiosidade:</strong>
                 Os ventos em Netuno podem ultrapassar 2.000 km/h.
             </div>
+        </div>
+
+        <div id="painel-astro" class="card" style="background-color: #172033; color: #ffffff; font-size: 16px;">
+            <h2>Painel Interativo</h2>
+            <p id="texto-painel">Teste cores de fundo e destaque no texto deste cartão.</p>
+
+            <label for="seletor-fundo">Cor de fundo:</label>
+            <select id="seletor-fundo">
+                <option value="#172033" selected>Padrão (azul escuro)</option>
+                <option value="#4c197d">Roxo escuro</option>
+                <option value="#1b4332">Verde escuro</option>
+                <option value="#5c1a1b">Vinho escuro</option>
+            </select>
+
+            <button type="button" id="btn-destaque">Destacar texto</button>
+            <button type="button" id="btn-restaurar">Restaurar</button>
         </div>
     </section>
     <footer class="rodap">
