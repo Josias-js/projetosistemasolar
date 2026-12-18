@@ -1,10 +1,10 @@
 # Integrante: Josias
 
-Minha contribuição: Desenvolvimento da página inicial e da base do CSS. Como o CSS base foi a minha parte, a paleta de cores das demais páginas seguiu a página inicial, que foi criada primeiro. Fiquei responsável também pelo desenvolvimento do java, para desenvolver as funções pedidas dentro do documento do projeto. Com a ajuda da IA tentei fazer de forma simples, mas que atendesse os requisistos pedidos
+Minha contribuição: Desenvolvimento da página inicial e da base do CSS. Como o CSS base foi a minha parte, a paleta de cores das demais páginas seguiu a página inicial, que foi criada primeiro. Fiquei responsável também pelo desenvolvimento do java, para desenvolver as funções pedidas dentro do documento do projeto. Com a ajuda da IA tentei fazer de forma simples, mas que atendesse os requisitos pedidos
 
 Arquivo e trecho/seletor: 'index.html' (header, nav, main, section class='cartao', footer class='rodap') e 'style.css' (body, .cabecario, #menunavegacao, .cartao, .rodap) 'script.js' ('cont', 'function', 'addeventlist').
 
-Decisão de HTML ou CSS e seu efeito: Separei a estrutura com header, main e footer; para organizar e estilizar melhor dentro do main, separei os blocos com section e criei a classe '.cartao1' e 'cartao2' para reutilizar o mesmo estilo nos cartões, apenas com a alteração para que os elementos aparecessem em coluna, já que no dois não à o uso de imagem Dentro do header, criei um menu de navegação com 'nav' e links ('a') que levam às outras páginas. Também defini a fonte com 'font-family' em elementos de destaque, como 'h1' e 'a'. Usei também o position absolute e position relative para colocar a etiqueta "destaque" no primeiro cartão do index.html
+Decisão de HTML ou CSS e seu efeito: Separei a estrutura com header, main e footer; para organizar e estilizar melhor dentro do main, separei os blocos com section e criei a classe '.cartao1' e 'cartao2' para reutilizar o mesmo estilo nos cartões, apenas com a alteração para que os elementos aparecessem em coluna, já que no dois não há o uso de imagem Dentro do header, criei um menu de navegação com 'nav' e links ('a') que levam às outras páginas. Também defini a fonte com 'font-family' em elementos de destaque, como 'h1' e 'a'. Usei também o position absolute e position relative para colocar a etiqueta "destaque" no primeiro cartão do index.html
 
 Interação que consigo explicar: Com a ajuda da inteligência artificial gerei a explicação das interções feitas no java: - Seletor de fundo (`#seletor-fundo`) → `change` → `mudarFundo` → `#painel-astro` → `style.backgroundColor` (com base em `seletorFundo.value`).
 - Botão de destaque (`#btn-destaque`) → `click` → `destacarComponente` → `#texto-painel` → `style.color` e `style.fontSize`.
@@ -54,8 +54,8 @@ Minha contribuição: Fiz a página da galeria, com algumas imagens e cards. Tam
 
 Arquivo e trecho/seletor: 'galeria.html' (img, p, h2, sction, class='item-galeria', div)
 
-Decisão de HTML ou CSS e seu efeito: Fiz três cartões com a mesma configuração para e adicionei as fotos com suas respectivas descrições e títulos, separei todas em diferentes 'sction' e usei a mesma escrita para melhor configuração com 'img' para a imagem 'h2' para o título e 'p' para uma breve descrição, todos os cartões possuem esta ordem.
+Decisão de HTML ou CSS e seu efeito: Fiz três cartões com a mesma configuração para e adicionei as fotos com suas respectivas descrições e títulos, separei todas em diferentes 'section' e usei a mesma escrita para melhor configuração com 'img' para a imagem 'h2' para o título e 'p' para uma breve descrição, todos os cartões possuem esta ordem.
 
-Teste ou problema investigado: Quando rodei o código, depois de josias adicionar o cartão de interação dentro do documento, vi que o cartão ficava dentro do cartão de netuno, quebrando a esturtura do site. Então observei um fechamento errado de 'div'
+Teste ou problema investigado: Quando rodei o código, depois de josias adicionar o cartão de interação dentro do documento, vi que o cartão ficava dentro do cartão de netuno, quebrando a estrutura do site. Então observei um fechamento errado de 'div'
 
 O que foi observado e o que foi corrigido: O cartão de interação estava dentro da div de netuno, fazendo com que ele se espremesse e ficasse com uma estilização estranha. Olhei o HTML e corrigi fechando a div de netuno antes de abrir o cartão de interação, e então o cartão de interação passou a ter um espaço próprio e ficou como eu desejava.
